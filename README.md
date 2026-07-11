@@ -1,5 +1,7 @@
 # Local Amazon Bedrock with MiniStack and Ollama
 
+![MiniStack Bedrock Local API](assets/bedrock_local_api.png)
+
 This is a sample application demonstrating how to emulate the Amazon Bedrock Runtime API locally using [MiniStack](https://github.com/ministack) and [Ollama](https://ollama.com/).
 
 This approach allows you to run existing `boto3` Bedrock applications against local open-source models without needing AWS credentials, cloud deployments, or incurring Bedrock API costs.
