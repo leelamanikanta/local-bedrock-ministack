@@ -58,7 +58,7 @@ python invoke_model_stream.py
 ## Learn More
 
 For a full write-up on zero-cost local Bedrock testing, see:
-https://stackmindset.com/articles/gen-ai/zero-cost-aws-bedrock-local-testing/
+https://stackmindset.com/articles/gen-ai/emulate-amazon-bedrock-locally-ministack-ollama/
 
 ## Going to Production
 
