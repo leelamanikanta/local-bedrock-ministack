@@ -63,3 +63,9 @@ https://stackmindset.com/articles/gen-ai/emulate-amazon-bedrock-locally-ministac
 ## Going to Production
 
 When you're ready to deploy your application to AWS, simply set the `TESTING_LOCALLY` environment variable to `false` (or remove the `endpoint_url` override in your code) and use your actual AWS credentials. Your application will communicate directly with the real Amazon Bedrock service without any code changes!
+
+---
+
+## Related Free Tool
+
+Sizing local Ollama / vLLM hardware? Try the client-side [LLM GPU VRAM & KV Cache Calculator](https://stackmindset.com/tools/gpu-vram-calculator/) on [StackMindset](https://stackmindset.com/).
